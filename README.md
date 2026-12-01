@@ -6,7 +6,12 @@ You register your accounts (credit cards, household bills, boletos, loans, finan
 
 > UI language: Brazilian Portuguese.
 
-<!-- Add screenshots here: docs/screenshots/painel.png, conta.png, relatorios.png -->
+<p>
+  <img src="docs/screenshots/painel.jpg" width="200" alt="Dashboard">
+  <img src="docs/screenshots/lancar-por-texto.jpg" width="200" alt="AI quick add">
+  <img src="docs/screenshots/formulario-ia.jpg" width="200" alt="Form filled by AI">
+  <img src="docs/screenshots/relatorios.jpg" width="200" alt="Reports">
+</p>
 
 ## Features
 
