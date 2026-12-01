@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Finance.ia",
+    "slug": "finance-ia",
+    "scheme": "financeia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0F14",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.financeia.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "color": "#34D399"
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1a245745-efec-4068-af65-d38931232fd2"
+      }
+    },
+    "owner": "nick92818",
+    "updates": {
+      "url": "https://u.expo.dev/1a245745-efec-4068-af65-d38931232fd2"
+    }
+  }
+}
